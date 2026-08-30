@@ -1,0 +1,18 @@
+# Downloaded PDF folders
+Initial_scrapping/ift_ai_pdfs/
+Initial_scrapping/ift_uce_pdfs/
+Initial_scrapping/*_pdfs/
+
+# Large generated data file (65MB — too big for a normal git repo)
+Initial_scrapping/historical_notifications.csv
+Initial_scrapping/ift_uce_pdf_links.csv
+Initial_scrapping/ift_ai_pdf_links.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables / secrets
+.env
