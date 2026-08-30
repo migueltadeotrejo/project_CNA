@@ -3,11 +3,17 @@ Initial_scrapping/ift_ai_pdfs/
 Initial_scrapping/ift_uce_pdfs/
 Initial_scrapping/*_pdfs/
 
-# Large generated data file (65MB — too big for a normal git repo)
+# Large generated data files
 Initial_scrapping/historical_notifications.csv
-Initial_scrapping/ift_uce_pdf_links.csv
-Initial_scrapping/ift_ai_pdf_links.csv
+Initial_scrapping/resolutions_opinions.csv
+Initial_scrapping/resolutions_opinions_sector.csv
+Initial_scrapping/resolutions_*.csv
+Initial_scrapping/resoluciones_*.csv
+# Selenium download scaffolding + sector CSV exports
+Initial_scrapping/downloads_tmp/
+resolutions_raw_sectors/
 
+ift_uce_pdf_links.csv
 # Python
 __pycache__/
 *.pyc
